@@ -31,7 +31,7 @@ chrono = { version = "0.4", default-features = false, features = ["now", "std"] 
 argon2 = "0.5"
 jsonwebtoken = { version = "10", default-features = false, features = ["rust_crypto", "use_pem"] }
 uuid = { version = "1", features = ["v4"] }
-rsa = "0.9"            # RS256 signing key load + JWKS modulus/exponent
+rsa = "0.10"            # RS256 signing key load + JWKS modulus/exponent
 base64 = "0.22"        # JWKS base64url
 rand = "0.8"           # opaque refresh-token entropy (OsRng)
 sha2 = "0.10"          # JWT kid fingerprint + refresh-token HMAC key derivation
