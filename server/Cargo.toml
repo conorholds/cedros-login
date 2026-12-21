@@ -87,7 +87,7 @@ base64 = "0.22"
 url = "2"
 aes-gcm = "0.10"
 dashmap = "5"
-zip = { version = "2", default-features = false, features = ["deflate"] }
+zip = { version = "9", default-features = false, features = ["deflate-flate2-zlib-rs"] }
 # Zeroize sensitive data in memory
 zeroize = { version = "1", features = ["derive"] }
 
